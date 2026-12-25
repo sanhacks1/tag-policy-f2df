@@ -1,2 +1,2 @@
 #!/bin/bash
-echo deployed
+echo deployed own dac10d
