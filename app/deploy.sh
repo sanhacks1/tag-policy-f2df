@@ -1,2 +1,2 @@
 #!/bin/bash
-echo deployed
+echo deployed own 6d7f1d
